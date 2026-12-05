@@ -14,13 +14,7 @@
 
 A research prototype that turns a short natural-language command (for example *"reply to Priya about the Q3 invoice and
 mention the Friday deadline"*) into an email draft, using only the emails that belong to the **current context**, and then
-**verifies every sentence** of the draft against the facts it is allowed to state.
-
-> **Status: research prototype.** All reported results come from a synthetic benchmark and are published together with
-> their limitations in [`docs/EVALUATION.md`](docs/EVALUATION.md). Nothing is ever sent automatically; the Gmail extension
-> only fills the compose window.
-
-A research prototype for composing email drafts from short natural-language commands. Three ideas are
+**verifies every sentence** of the draft against the facts it is allowed to state.A research prototype for composing email drafts from short natural-language commands. Three ideas are
 implemented and measured:
 
 1. **Context-scoped retrieval.** Each context (work, business, personal, …) has its own search index. A query in one
@@ -32,9 +26,10 @@ implemented and measured:
    names a draft may state come from a fact set built from the command, the context profile and the retrieved
    evidence. Every sentence of a generated draft is then checked against it; contradictions and unsupported
    claims are shown inline, with a one-click "remove this sentence".
-
-> **Status: research prototype.** All results are on a synthetic benchmark and are reported with their limits
-> (`docs/EVALUATION.md`). Nothing is sent automatically; the Gmail extension only fills the compose window.
+   
+> **Status: research prototype.** All reported results come from a synthetic benchmark and are published together with
+> their limitations in [`docs/EVALUATION.md`](docs/EVALUATION.md). Nothing is ever sent automatically; the Gmail extension
+> only fills the compose window.
 
 ## Table of contents
 
@@ -50,7 +45,6 @@ implemented and measured:
 - [Security and privacy](#security-and-privacy)
 - [Documentation](#documentation)
 - [Limitations](#limitations)
-- [Contributing](#contributing)
 
 ## Why this project
 
