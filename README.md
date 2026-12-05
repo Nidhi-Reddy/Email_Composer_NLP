@@ -36,7 +36,6 @@ mention the Friday deadline"*) into an email draft, using only the emails that b
 - [Security and privacy](#security-and-privacy)
 - [Documentation](#documentation)
 - [Limitations](#limitations)
-- [Contributing](#contributing)
 
 ## Why this project
 
