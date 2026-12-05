@@ -20,9 +20,6 @@ mention the Friday deadline"*) into an email draft, using only the emails that b
 > their limitations in [`docs/EVALUATION.md`](docs/EVALUATION.md). Nothing is ever sent automatically; the Gmail extension
 > only fills the compose window.
 
----
-# Context-Scoped Email Composer
-
 A research prototype for composing email drafts from short natural-language commands. Three ideas are
 implemented and measured:
 
