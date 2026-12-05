@@ -1,0 +1,4 @@
+# Optional model backends (heavy). Install only what you enable.
+sentence-transformers>=2.7,<4.0   # EMBEDDING_MODEL: dense retrieval
+transformers>=4.40,<5.0           # NLI_MODEL: NLI claim verification (also needs torch)
+torch>=2.2,<3.0

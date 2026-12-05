@@ -1,0 +1,44 @@
+[
+ {
+  "seed": 0,
+  "emails": 727,
+  "threads": 178,
+  "contexts": 6,
+  "queries": 360,
+  "deadline": 295,
+  "pronoun": 38,
+  "common": 261,
+  "indirect": 99,
+  "rel2": 4.138888888888889,
+  "rel1": 8.113888888888889,
+  "contacts": 37
+ },
+ {
+  "seed": 1,
+  "emails": 728,
+  "threads": 183,
+  "contexts": 6,
+  "queries": 360,
+  "deadline": 291,
+  "pronoun": 37,
+  "common": 264,
+  "indirect": 96,
+  "rel2": 3.9944444444444445,
+  "rel1": 8.194444444444445,
+  "contacts": 37
+ },
+ {
+  "seed": 2,
+  "emails": 729,
+  "threads": 182,
+  "contexts": 6,
+  "queries": 360,
+  "deadline": 297,
+  "pronoun": 37,
+  "common": 246,
+  "indirect": 114,
+  "rel2": 4.061111111111111,
+  "rel1": 8.041666666666666,
+  "contacts": 37
+ }
+]

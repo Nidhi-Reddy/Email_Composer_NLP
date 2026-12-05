@@ -1,0 +1,12 @@
+# Runtime. Versions are bounded to the tested major/minor series; use requirements-lock.txt
+# (generated with `pip freeze` in your environment) for exact reproducibility.
+fastapi>=0.110,<1.0
+uvicorn[standard]>=0.27,<1.0
+pydantic>=2.5,<3.0
+sqlalchemy>=2.0,<2.1
+alembic>=1.13,<2.0
+numpy>=1.26,<3.0
+scikit-learn>=1.4,<2.0
+python-dotenv>=1.0,<2.0
+requests>=2.31,<3.0
+google-genai>=1.0,<2.0

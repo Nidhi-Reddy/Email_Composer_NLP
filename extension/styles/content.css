@@ -1,0 +1,274 @@
+/* Smart Email Composer Gmail Integration Styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Floating Entry Launcher Button */
+#sec-launcher-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999990;
+  background: linear-gradient(135deg, #2563eb 0%, #06b6d4 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+  padding: 10px 18px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.45);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease-in-out;
+  user-select: none;
+}
+
+#sec-launcher-btn:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.6);
+}
+
+/* Side Panel Drawer */
+#sec-side-panel {
+  position: fixed;
+  top: 0;
+  right: -460px;
+  width: 440px;
+  height: 100vh;
+  z-index: 999999;
+  background: #0f172a;
+  border-left: 1px solid #1e293b;
+  box-shadow: -10px 0 35px rgba(0, 0, 0, 0.6);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  transition: right 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-sizing: border-box;
+}
+
+#sec-side-panel.sec-open {
+  right: 0;
+}
+
+/* Side Panel Header */
+.sec-header {
+  padding: 16px 20px;
+  background: #131926;
+  border-bottom: 1px solid #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sec-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sec-subtitle {
+  font-size: 11px;
+  color: #06b6d4;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.sec-close-btn {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.sec-close-btn:hover {
+  color: #ffffff;
+  background: #1e293b;
+}
+
+/* Panel Body */
+.sec-body {
+  padding: 20px;
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Input Fields */
+.sec-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #cbd5e1;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.sec-input {
+  width: 100%;
+  background: #0b0f17;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: #f8fafc;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.sec-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.sec-textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Primary Button */
+.sec-btn-primary {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+  transition: all 0.15s ease;
+  width: 100%;
+}
+
+.sec-btn-primary:hover {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+}
+
+.sec-btn-success {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  margin-top: 10px;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+/* Variant Tabs */
+.sec-tabs {
+  display: flex;
+  background: #0b0f17;
+  padding: 3px;
+  border-radius: 8px;
+  border: 1px solid #1e293b;
+  margin-bottom: 12px;
+}
+
+.sec-tab-btn {
+  flex: 1;
+  padding: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.sec-tab-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+/* Result Card */
+.sec-result-card {
+  background: #0b0f17;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.sec-subject-line {
+  font-size: 13px;
+  font-weight: 700;
+  color: #38bdf8;
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #1e293b;
+}
+
+.sec-body-text {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #e2e8f0;
+  white-space: pre-wrap;
+}
+
+/* Badge */
+.sec-badge-emerald {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* Toast */
+.sec-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #10b981;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  z-index: 1000000;
+  display: none;
+}
+
+/* ---- additions: honest status, flags, accessibility ---- */
+.sec-scope { font-size: 12px; padding: 6px 8px; border-left: 5px solid #38bdf8; background: rgba(148,163,184,.12); border-radius: 4px; }
+.sec-message { font-size: 12px; min-height: 0; }
+.sec-message-error { color: #b91c1c; background: #fee2e2; padding: 6px 8px; border-radius: 6px; }
+.sec-note { font-size: 11px; color: #64748b; margin: 4px 0; }
+.sec-note-warn { color: #92400e; background: #fef3c7; padding: 4px 6px; border-radius: 4px; }
+.sec-verify { font-size: 12px; margin-top: 8px; padding: 6px 8px; border-radius: 6px; }
+.sec-verify-ok { background: #d1fae5; color: #065f46; } .sec-verify-warn { background: #fef3c7; color: #92400e; } .sec-verify-bad { background: #fee2e2; color: #991b1b; }
+.sec-flag { border-radius: 3px; text-decoration: underline wavy; text-underline-offset: 3px; }
+.sec-flag-unsupported { background: #fef3c7; } .sec-flag-contradicted { background: #fee2e2; }
+.sec-flag-item { font-size: 12px; margin: 6px 0; padding: 6px 8px; border-left: 3px solid #f59e0b; background: rgba(245,158,11,.1); }
+.sec-details { margin: 8px 0; font-size: 12px; } .sec-ev { margin: 6px 0; }
+.sec-actions { display: flex; gap: 8px; margin-top: 8px; }
+.sec-btn-secondary { padding: 6px 10px; border-radius: 6px; border: 1px solid #94a3b8; background: transparent; cursor: pointer; margin: 4px 4px 0 0; }
+#sec-side-panel button:focus-visible, #sec-side-panel select:focus-visible, #sec-side-panel textarea:focus-visible, #sec-side-panel input:focus-visible, #sec-launcher-btn:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }

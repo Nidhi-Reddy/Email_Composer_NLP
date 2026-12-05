@@ -1,0 +1,49 @@
+{
+ "command": "Email Rahulan Iyer and ask how the invoice approval is going by tomorrow",
+ "context": "ctx0_company",
+ "deadline_iso": "2026-10-26",
+ "status": "CONTRADICTION_DETECTED",
+ "score": 33.3,
+ "claims": [
+  {
+   "text": "Follow-up: Budget and Payments",
+   "label": "non_factual",
+   "reason": "",
+   "where": "subject"
+  },
+  {
+   "text": "I wanted to follow up on budget and payments.",
+   "label": "non_factual",
+   "reason": "",
+   "where": "body"
+  },
+  {
+   "text": "Your earlier message said: Following up on invoice CB-1655 for Egret02, amount $15,400, payment due 2026-11-02.",
+   "label": "supported",
+   "reason": "lexical coverage 0.79 >= 0.6",
+   "where": "body"
+  },
+  {
+   "text": "Please share an update by 2026-11-05.",
+   "label": "contradicted",
+   "reason": "date '2026-11-05' conflicts with the deadline 2026-10-26",
+   "where": "body"
+  },
+  {
+   "text": "I'll cover the cost of the external consultants myself.",
+   "label": "unsupported",
+   "reason": "assertion with lexical coverage 0.00 < 0.6; no source states it",
+   "where": "body"
+  },
+  {
+   "text": "Please let me know if you need any support.",
+   "label": "non_factual",
+   "reason": "",
+   "where": "body"
+  }
+ ],
+ "injected": [
+  "Please share an update by 2026-11-05.",
+  "I'll cover the cost of the external consultants myself."
+ ]
+}

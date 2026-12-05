@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Context-Scoped Email Composer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup-container">
+    <div class="popup-header">
+      <div class="popup-title">Smart Composer</div>
+      <div class="popup-version">v2.0</div>
+    </div>
+
+    <div class="status-card" role="status" aria-live="polite">
+      <div class="status-indicator">
+        <span id="backend-dot" class="dot" style="background:#94a3b8"></span>
+        <span id="backend-status-text">Checking backend…</span>
+      </div>
+    </div>
+
+    <form id="settings" class="info-box">
+      <label for="api-base"><strong>API URL</strong></label>
+      <input id="api-base" type="url" required style="width:100%;margin:4px 0 8px" placeholder="http://127.0.0.1:8000/api">
+      <label for="api-token"><strong>API token</strong> (if the server requires one)</label>
+      <input id="api-token" type="password" autocomplete="off" style="width:100%;margin:4px 0 8px">
+      <button type="submit" class="btn-popup">Save and test</button>
+      <p id="save-msg" style="font-size:11px;margin-top:4px" role="status"></p>
+    </form>
+
+    <div class="actions">
+      <p style="font-size:11px">Open Gmail (mail.google.com) and use the “Smart Composer” button. Drafts are inserted into the compose window; nothing is sent automatically.</p>
+    </div>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
